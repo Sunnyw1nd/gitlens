@@ -1,0 +1,5 @@
+{
+  "name": "GitLens - GitHub Code Visualizer",
+  "description": "A tool to visualize GitHub project structures and analyze code with syntax highlighting.",
+  "requestFramePermissions": []
+}
